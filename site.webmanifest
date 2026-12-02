@@ -1,0 +1,20 @@
+{
+ "name": "Kernersville Water Damage Pros",
+ "short_name": "KWD Pros",
+ "start_url": "/",
+ "display": "browser",
+ "theme_color": "#4F46E5",
+ "background_color": "#F7F6FE",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
